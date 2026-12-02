@@ -1,0 +1,49 @@
+{
+  "status": "FAIL",
+  "matched_comparable": 5,
+  "budget": 1,
+  "minimum": 5,
+  "new_retry_debt": [
+    [
+      "Android",
+      "Pixel 9",
+      "Checkout",
+      "01"
+    ],
+    [
+      "iOS",
+      "iPhone 16",
+      "Checkout",
+      "01"
+    ]
+  ],
+  "recovered_in_both": [
+    [
+      "iOS",
+      "iPhone 16",
+      "Login",
+      "01"
+    ]
+  ],
+  "improved": [
+    [
+      "iOS",
+      "iPhone 16",
+      "Search",
+      "01"
+    ]
+  ],
+  "unchanged_clean": [
+    [
+      "Android",
+      "Pixel 9",
+      "Login",
+      "01"
+    ]
+  ],
+  "missing_candidate": [],
+  "new_candidate": [],
+  "excluded_quarantine": [],
+  "not_comparable": [],
+  "candidate_terminal_failures": []
+}

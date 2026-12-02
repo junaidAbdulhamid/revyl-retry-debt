@@ -1,0 +1,54 @@
+[
+  {
+    "platform": "iOS",
+    "device": "iPhone 16",
+    "test": "Checkout",
+    "sample": "01",
+    "attempts": [
+      "pass"
+    ],
+    "quarantined": false
+  },
+  {
+    "platform": "Android",
+    "device": "Pixel 9",
+    "test": "Checkout",
+    "sample": "01",
+    "attempts": [
+      "pass"
+    ],
+    "quarantined": false
+  },
+  {
+    "platform": "iOS",
+    "device": "iPhone 16",
+    "test": "Login",
+    "sample": "01",
+    "attempts": [
+      "assertion",
+      "pass"
+    ],
+    "quarantined": false
+  },
+  {
+    "platform": "Android",
+    "device": "Pixel 9",
+    "test": "Login",
+    "sample": "01",
+    "attempts": [
+      "pass"
+    ],
+    "quarantined": false
+  },
+  {
+    "platform": "iOS",
+    "device": "iPhone 16",
+    "test": "Search",
+    "sample": "01",
+    "attempts": [
+      "assertion",
+      "pass"
+    ],
+    "quarantined": false
+  }
+]
